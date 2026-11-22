@@ -7,14 +7,21 @@ import { analyser, difficultes } from '../src/lib/ortho.js';
 const BASE = (process.env.ALBERT_BASE_URL || 'https://albert.api.etalab.gouv.fr/v1').replace(/\/$/, '');
 let modeleEnCache = null;
 
+/** La liste Albert peut changer d'ordre : choisir explicitement le modèle testé. */
+export function selectionnerModele(modeles) {
+  const texte = modeles.filter((m) => m.type === 'text-generation');
+  return texte.find((m) => m.id === 'gpt-oss-120b')
+    || texte.find((m) => /large/i.test(m.id))
+    || texte[0];
+}
+
 async function choisirModele(cle) {
   if (process.env.ALBERT_MODEL) return process.env.ALBERT_MODEL;
   if (modeleEnCache) return modeleEnCache;
   const r = await fetch(`${BASE}/models`, { headers: { Authorization: `Bearer ${cle}` } });
   if (!r.ok) throw new Error(`Albert : liste des modèles indisponible (${r.status}).`);
   const { data = [] } = await r.json();
-  const texte = data.filter((m) => m.type === 'text-generation');
-  const prefere = texte.find((m) => /large/i.test(m.id)) || texte[0];
+  const prefere = selectionnerModele(data);
   if (!prefere) throw new Error('Albert : aucun modèle de génération de texte disponible.');
   modeleEnCache = prefere.id;
   return modeleEnCache;
@@ -47,7 +54,7 @@ async function appelerAlbert(messages, mode) {
   const json = await r.json();
   const choix = json.choices?.[0];
   if (choix?.finish_reason === 'length') {
-    const conseil = mode === 'complet' ? 'Essayez de générer une activité à la fois.' : 'Essayez avec moins de mots dans la liste.';
+    const conseil = mode === 'complet' ? 'Essayez de générer une activité à la fois.' : 'Réessayez cette activité ; si le problème revient, divisez la liste.';
     throw Object.assign(new Error(`Albert a atteint sa limite de sortie. ${conseil}`), { statut: 502 });
   }
   return { contenu: choix?.message?.content || '', model };

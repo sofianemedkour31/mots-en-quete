@@ -63,7 +63,7 @@ Un ancien fichier `parcours.json` de « Parcours lecture » peut être importé 
 |---|---|
 | `ALBERT_API_KEY` | Votre clé Albert (DINUM). Elle reste côté serveur. |
 | `STUDIO_CODE` | Le code à saisir pour utiliser le studio. Il protège votre quota Albert. |
-| `ALBERT_MODEL` | Facultatif. S'il est vide, le premier modèle « large » disponible est choisi. |
+| `ALBERT_MODEL` | Facultatif. S'il est vide, `gpt-oss-120b` est choisi s'il est disponible, puis un modèle « large », puis le premier modèle de génération de texte. |
 | `GITHUB_TOKEN`, `GITHUB_REPO`, `GITHUB_BRANCH` | Facultatif : active le bouton **Publier**. `GITHUB_REPO` doit être au format `proprietaire/depot`, et `GITHUB_BRANCH` doit être la branche de production (par défaut `main`). Le jeton doit être *fine-grained*, limité au dépôt, avec le droit *Contents : Read and write*. |
 
 3. Ajoutez les valeurs directement dans Vercel. Le fichier `.env` local est exclu de Git ; `.env.example` ne contient que les noms des variables. Redéployez après avoir configuré les variables.

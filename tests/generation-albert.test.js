@@ -3,13 +3,22 @@ import assert from 'node:assert/strict';
 import { construireMessages, nettoyer, preparerPointsLoupe } from '../api/_lib/generation.js';
 import { piegesAuto, regleLoupe } from '../src/lib/ortho.js';
 import { preparerListe } from '../src/donnees.js';
-import handler from '../api/albert.js';
+import handler, { selectionnerModele } from '../api/albert.js';
 
 const demande = { titre: 'Les mots', mots: ['bateau', 'gâteau'], reglages: { nbPhrasesBoss: 2 } };
 const pointsLoupe = preparerPointsLoupe(demande.mots, [
   { mot: 'bateau', indices: [5, 3, 4, 99, 3] },
   { mot: 'gâteau', indices: [1, 3, 4, 5] },
 ]);
+
+test('le choix du modèle ne dépend pas de l’ordre renvoyé par Albert', () => {
+  const modeles = [
+    { id: 'deepseek-v4-flash-0731', type: 'text-generation' },
+    { id: 'gpt-oss-120b', type: 'text-generation' },
+  ];
+  assert.equal(selectionnerModele(modeles).id, 'gpt-oss-120b');
+  assert.equal(selectionnerModele(modeles.slice(0, 1)).id, 'deepseek-v4-flash-0731');
+});
 
 test('les demandes par activité ne réclament que les champs utiles', () => {
   const pieges = construireMessages({ ...demande, mode: 'pieges' })[1].content;
