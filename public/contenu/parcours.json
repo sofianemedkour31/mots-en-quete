@@ -220,25 +220,11 @@
               "mot": "j'ai vu",
               "syllabes": "j'ai vu",
               "pieges": [
-                1,
                 2,
                 3
               ],
-              "astucesLoupe": [
-                {
-                  "debut": 1,
-                  "lettres": "'",
-                  "texte": "L'apostrophe remplace la lettre qui a disparu.",
-                  "aValider": false
-                },
-                {
-                  "debut": 2,
-                  "lettres": "ai",
-                  "texte": "Le groupe 'ai' se prononce comme [e]",
-                  "aValider": false
-                }
-              ],
-              "astuce": "L'apostrophe remplace la lettre qui a disparu. Le groupe 'ai' se prononce comme [e]",
+              "astucesLoupe": [],
+              "astuce": "",
               "famille": "",
               "phrase": "J'ai vu un papillon bleu dans le jardin."
             },
@@ -2336,7 +2322,6 @@
           "valide": true,
           "mots": [
             {
-              "mot": "l'Egypte",
               "syllabes": "l'E/gy/pte",
               "pieges": [
                 2,
@@ -2344,6 +2329,10 @@
                 4,
                 7
               ],
+              "astuce": "Attention à la majuscule. Le g fait le son [j] car il est devant e, i ou y. y se prononce [i] dans Egypte. Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "L'explorateur visite l'Egypte pendant les vacances d'été.",
+              "mot": "l'Egypte",
               "astucesLoupe": [
                 {
                   "debut": 2,
@@ -2369,17 +2358,17 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention à la majuscule. Le g fait le son [j] car il est devant e, i ou y. y se prononce [i] dans Egypte. Le e final ne se prononce pas.",
-              "famille": "",
-              "phrase": "L'explorateur visite l'Egypte pendant les vacances d'été."
+              ]
             },
             {
-              "mot": "un dieu",
               "syllabes": "un dieu",
               "pieges": [
                 6
               ],
+              "astuce": "u muet",
+              "famille": "",
+              "phrase": "Dans le temple, on rend hommage à un dieu ancien.",
+              "mot": "un dieu",
               "astucesLoupe": [
                 {
                   "debut": 6,
@@ -2387,17 +2376,17 @@
                   "texte": "u muet",
                   "aValider": false
                 }
-              ],
-              "astuce": "u muet",
-              "famille": "",
-              "phrase": "Dans le temple, on rend hommage à un dieu ancien."
+              ]
             },
             {
-              "mot": "la mort",
               "syllabes": "la mort",
               "pieges": [
                 6
               ],
+              "astuce": "Attention au t muet à la fin.",
+              "famille": "",
+              "phrase": "Les enfants apprennent que la mort fait partie de la vie.",
+              "mot": "la mort",
               "astucesLoupe": [
                 {
                   "debut": 6,
@@ -2405,19 +2394,19 @@
                   "texte": "Attention au t muet à la fin.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention au t muet à la fin.",
-              "famille": "",
-              "phrase": "Les enfants apprennent que la mort fait partie de la vie."
+              ]
             },
             {
-              "mot": "le voyage",
               "syllabes": "le voya/ge",
               "pieges": [
                 5,
                 7,
                 8
               ],
+              "astuce": "y se prononce [i] dans voyage. Le g fait le son [j] car il est devant e, i ou y. Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "Le voyage en train nous a fait découvrir de nouveaux paysages.",
+              "mot": "le voyage",
               "astucesLoupe": [
                 {
                   "debut": 5,
@@ -2437,17 +2426,17 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "y se prononce [i] dans voyage. Le g fait le son [j] car il est devant e, i ou y. Le e final ne se prononce pas.",
-              "famille": "",
-              "phrase": "Le voyage en train nous a fait découvrir de nouveaux paysages."
+              ]
             },
             {
-              "mot": "la vie",
               "syllabes": "la vie",
               "pieges": [
                 5
               ],
+              "astuce": "Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "Chaque jour, la vie offre de petites surprises inattendues.",
+              "mot": "la vie",
               "astucesLoupe": [
                 {
                   "debut": 5,
@@ -2455,17 +2444,17 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Le e final ne se prononce pas.",
-              "famille": "",
-              "phrase": "Chaque jour, la vie offre de petites surprises inattendues."
+              ]
             },
             {
-              "mot": "le seuil",
               "syllabes": "le seuil",
               "pieges": [
                 5
               ],
+              "astuce": "u muet",
+              "famille": "",
+              "phrase": "",
+              "mot": "le seuil",
               "astucesLoupe": [
                 {
                   "debut": 5,
@@ -2473,18 +2462,18 @@
                   "texte": "u muet",
                   "aValider": false
                 }
-              ],
-              "astuce": "u muet",
-              "famille": "",
-              "phrase": ""
+              ]
             },
             {
-              "mot": "le corps",
               "syllabes": "le corps",
               "pieges": [
                 6,
                 7
               ],
+              "astuce": "p muet Attention au s muet à la fin.",
+              "famille": "",
+              "phrase": "Le médecin examine le corps pour détecter la maladie.",
+              "mot": "le corps",
               "astucesLoupe": [
                 {
                   "debut": 6,
@@ -2498,37 +2487,37 @@
                   "texte": "Attention au s muet à la fin.",
                   "aValider": false
                 }
-              ],
-              "astuce": "p muet Attention au s muet à la fin.",
-              "famille": "",
-              "phrase": "Le médecin examine le corps pour détecter la maladie."
+              ]
             },
             {
-              "mot": "abriter",
               "syllabes": "a/bri/ter",
               "pieges": [],
-              "astucesLoupe": [],
               "astuce": "",
               "famille": "",
-              "phrase": "Cette petite maison sert à abriter les oiseaux blessés."
+              "phrase": "Cette petite maison sert à abriter les oiseaux blessés.",
+              "mot": "abriter",
+              "astucesLoupe": []
             },
             {
-              "mot": "penser",
               "syllabes": "pen/ser",
               "pieges": [],
-              "astucesLoupe": [],
               "astuce": "",
               "famille": "",
-              "phrase": "Il faut toujours prendre le temps de bien penser."
+              "phrase": "Il faut toujours prendre le temps de bien penser.",
+              "mot": "penser",
+              "astucesLoupe": []
             },
             {
-              "mot": "pareil",
               "syllabes": "pa/reil",
               "pieges": [
                 3,
                 4,
                 5
               ],
+              "astuce": "eil se prononce [ɛj]",
+              "famille": "",
+              "phrase": "Ce dessin est pareil à celui que j'ai vu hier.",
+              "mot": "pareil",
               "groupesLoupe": [
                 [
                   3,
@@ -2543,13 +2532,9 @@
                   "texte": "eil se prononce [ɛj]",
                   "aValider": false
                 }
-              ],
-              "astuce": "eil se prononce [ɛj]",
-              "famille": "",
-              "phrase": "Ce dessin est pareil à celui que j'ai vu hier."
+              ]
             },
             {
-              "mot": "pareille",
               "syllabes": "pa/reille",
               "pieges": [
                 3,
@@ -2558,6 +2543,10 @@
                 6,
                 7
               ],
+              "astuce": "eille se prononce [ɛj]",
+              "famille": "",
+              "phrase": "Cette robe est pareille à celle de ma sœur.",
+              "mot": "pareille",
               "groupesLoupe": [
                 [
                   3,
@@ -2574,17 +2563,17 @@
                   "texte": "eille se prononce [ɛj]",
                   "aValider": false
                 }
-              ],
-              "astuce": "eille se prononce [ɛj]",
-              "famille": "",
-              "phrase": "Cette robe est pareille à celle de ma sœur."
+              ]
             },
             {
-              "mot": "éternel",
               "syllabes": "é/ter/nel",
               "pieges": [
                 0
               ],
+              "astuce": "Attention à l'accent sur le é.",
+              "famille": "",
+              "phrase": "L'amour d'une mère est éternel et inconditionnel.",
+              "mot": "éternel",
               "astucesLoupe": [
                 {
                   "debut": 0,
@@ -2592,13 +2581,9 @@
                   "texte": "Attention à l'accent sur le é.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention à l'accent sur le é.",
-              "famille": "",
-              "phrase": "L'amour d'une mère est éternel et inconditionnel."
+              ]
             },
             {
-              "mot": "éternelle",
               "syllabes": "é/ter/nel/le",
               "pieges": [
                 0,
@@ -2606,6 +2591,10 @@
                 7,
                 8
               ],
+              "astuce": "Attention à l'accent sur le é. Attention à la double consonne. Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "La beauté de la nature reste éternelle malgré le temps.",
+              "mot": "éternelle",
               "astucesLoupe": [
                 {
                   "debut": 0,
@@ -2625,17 +2614,17 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention à l'accent sur le é. Attention à la double consonne. Le e final ne se prononce pas.",
-              "famille": "",
-              "phrase": "La beauté de la nature reste éternelle malgré le temps."
+              ]
             },
             {
-              "mot": "vers",
               "syllabes": "vers",
               "pieges": [
                 3
               ],
+              "astuce": "Attention au s muet à la fin.",
+              "famille": "",
+              "phrase": "Il a écrit un poème en vers simples et clairs.",
+              "mot": "vers",
               "astucesLoupe": [
                 {
                   "debut": 3,
@@ -2643,10 +2632,7 @@
                   "texte": "Attention au s muet à la fin.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention au s muet à la fin.",
-              "famille": "",
-              "phrase": "Il a écrit un poème en vers simples et clairs."
+              ]
             }
           ],
           "phrases": [
@@ -2666,12 +2652,15 @@
           "valide": true,
           "mots": [
             {
-              "mot": "une tombe",
               "syllabes": "u/ne tom/be",
               "pieges": [
                 6,
                 8
               ],
+              "astuce": "règle MBP Le e final ne se prononce pas.",
+              "famille": "tomber",
+              "phrase": "Une tombe se trouve dans le cimetière.",
+              "mot": "une tombe",
               "astucesLoupe": [
                 {
                   "debut": 6,
@@ -2685,18 +2674,18 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "règle MBP Le e final ne se prononce pas.",
-              "famille": "tomber",
-              "phrase": "Une tombe se trouve dans le cimetière."
+              ]
             },
             {
-              "mot": "un objet",
               "syllabes": "un ob/jet",
               "pieges": [
                 6,
                 7
               ],
+              "astuce": "Dans objet, le groupe \"et\" se prononce \"é\".",
+              "famille": "",
+              "phrase": "Il a trouvé un objet précieux.",
+              "mot": "un objet",
               "groupesLoupe": [
                 [
                   6,
@@ -2710,13 +2699,9 @@
                   "texte": "Dans objet, le groupe \"et\" se prononce \"é\".",
                   "aValider": false
                 }
-              ],
-              "astuce": "Dans objet, le groupe \"et\" se prononce \"é\".",
-              "famille": "",
-              "phrase": "Il a trouvé un objet précieux."
+              ]
             },
             {
-              "mot": "le réveil",
               "syllabes": "le ré/veil",
               "pieges": [
                 4,
@@ -2724,6 +2709,10 @@
                 7,
                 8
               ],
+              "astuce": "Attention à l'accent sur le é. nom masculin",
+              "famille": "",
+              "phrase": "Le réveil sonne chaque matin.",
+              "mot": "le réveil",
               "groupesLoupe": [
                 [
                   4
@@ -2747,36 +2736,36 @@
                   "texte": "nom masculin",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention à l'accent sur le é. nom masculin",
-              "famille": "",
-              "phrase": "Le réveil sonne chaque matin."
+              ]
             },
             {
-              "mot": "montrer",
               "syllabes": "mon/trer",
               "pieges": [],
-              "astucesLoupe": [],
               "astuce": "",
               "famille": "",
-              "phrase": "Je vais montrer mon dessin."
+              "phrase": "Je vais montrer mon dessin.",
+              "mot": "montrer",
+              "astucesLoupe": []
             },
             {
-              "mot": "trouver",
               "syllabes": "trou/ver",
               "pieges": [],
-              "astucesLoupe": [],
               "astuce": "",
               "famille": "",
-              "phrase": "Nous devons trouver la solution."
+              "phrase": "Nous devons trouver la solution.",
+              "mot": "trouver",
+              "astucesLoupe": []
             },
             {
-              "mot": "personnel",
               "syllabes": "per/son/nel",
               "pieges": [
                 5,
                 6
               ],
+              "astuce": "Attention à la double consonne.",
+              "famille": "",
+              "phrase": "Ce problème est personnel.",
+              "mot": "personnel",
               "astucesLoupe": [
                 {
                   "debut": 5,
@@ -2784,13 +2773,9 @@
                   "texte": "Attention à la double consonne.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention à la double consonne.",
-              "famille": "",
-              "phrase": "Ce problème est personnel."
+              ]
             },
             {
-              "mot": "personnelle",
               "syllabes": "per/son/nel/le",
               "pieges": [
                 5,
@@ -2799,6 +2784,10 @@
                 9,
                 10
               ],
+              "astuce": "Attention à la double consonne. Attention à la double consonne. Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "Cette décision est personnelle.",
+              "mot": "personnelle",
               "astucesLoupe": [
                 {
                   "debut": 5,
@@ -2818,19 +2807,19 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention à la double consonne. Attention à la double consonne. Le e final ne se prononce pas.",
-              "famille": "",
-              "phrase": "Cette décision est personnelle."
+              ]
             },
             {
-              "mot": "plein",
               "syllabes": "plein",
               "pieges": [
                 2,
                 3,
                 4
               ],
+              "astuce": "Le groupe \"ein\" se prononce comme le son [ɛ̃]",
+              "famille": "",
+              "phrase": "Le verre est plein d'eau.",
+              "mot": "plein",
               "groupesLoupe": [
                 [
                   2,
@@ -2845,19 +2834,19 @@
                   "texte": "Le groupe \"ein\" se prononce comme le son [ɛ̃]",
                   "aValider": false
                 }
-              ],
-              "astuce": "Le groupe \"ein\" se prononce comme le son [ɛ̃]",
-              "famille": "",
-              "phrase": "Le verre est plein d'eau."
+              ]
             },
             {
-              "mot": "pleine",
               "syllabes": "plei/ne",
               "pieges": [
                 2,
                 3,
                 5
               ],
+              "astuce": "Le groupe \"ei\" se prononce [ɛ] comme dans \"seine\". Le e final ne se prononce pas.",
+              "famille": "plein",
+              "phrase": "La boîte est pleine de bonbons.",
+              "mot": "pleine",
               "astucesLoupe": [
                 {
                   "debut": 2,
@@ -2871,17 +2860,17 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Le groupe \"ei\" se prononce [ɛ] comme dans \"seine\". Le e final ne se prononce pas.",
-              "famille": "plein",
-              "phrase": "La boîte est pleine de bonbons."
+              ]
             },
             {
-              "mot": "toujours",
               "syllabes": "tou/jours",
               "pieges": [
                 7
               ],
+              "astuce": "Attention au s muet à la fin.",
+              "famille": "",
+              "phrase": "Il vient toujours à l'heure.",
+              "mot": "toujours",
               "astucesLoupe": [
                 {
                   "debut": 7,
@@ -2889,19 +2878,19 @@
                   "texte": "Attention au s muet à la fin.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention au s muet à la fin.",
-              "famille": "",
-              "phrase": "Il vient toujours à l'heure."
+              ]
             },
             {
-              "mot": "afin que",
               "syllabes": "a/fin que",
               "pieges": [
                 2,
                 3,
                 7
               ],
+              "astuce": "Le groupe \"in\" de lapin Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "Il travaille afin que tout réussisse.",
+              "mot": "afin que",
               "groupesLoupe": [
                 [
                   2,
@@ -2924,18 +2913,18 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Le groupe \"in\" de lapin Le e final ne se prononce pas.",
-              "famille": "",
-              "phrase": "Il travaille afin que tout réussisse."
+              ]
             },
             {
-              "mot": "dès",
               "syllabes": "dès",
               "pieges": [
                 1,
                 2
               ],
+              "astuce": "Attention à l'accent sur le è. Attention au s muet à la fin.",
+              "famille": "",
+              "phrase": "Nous partons dès le matin.",
+              "mot": "dès",
               "astucesLoupe": [
                 {
                   "debut": 1,
@@ -2949,10 +2938,7 @@
                   "texte": "Attention au s muet à la fin.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention à l'accent sur le è. Attention au s muet à la fin.",
-              "famille": "",
-              "phrase": "Nous partons dès le matin."
+              ]
             }
           ],
           "phrases": [
@@ -2993,5 +2979,5 @@
       "listes": []
     }
   ],
-  "publieLe": "2026-11-30T18:09:30.284Z"
+  "publieLe": "2026-11-30T18:13:22.586Z"
 }
