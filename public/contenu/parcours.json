@@ -80,12 +80,15 @@
           "valide": true,
           "mots": [
             {
-              "mot": "un pou",
               "syllabes": "un pou",
               "pieges": [
                 4,
                 5
               ],
+              "astuce": "Le son « ou » se garde comme dans « poule ».",
+              "famille": "poule",
+              "phrase": "",
+              "mot": "un pou",
               "groupesLoupe": [
                 [
                   4,
@@ -99,17 +102,17 @@
                   "texte": "Le son « ou » se garde comme dans « poule ».",
                   "aValider": false
                 }
-              ],
-              "astuce": "Le son « ou » se garde comme dans « poule ».",
-              "famille": "poule",
-              "phrase": ""
+              ]
             },
             {
-              "mot": "une tomate",
               "syllabes": "u/ne to/ma/te",
               "pieges": [
                 9
               ],
+              "astuce": "Le e final ne se prononce pas.",
+              "famille": "tomates",
+              "phrase": "J'ai acheté une tomate au marché.",
+              "mot": "une tomate",
               "astucesLoupe": [
                 {
                   "debut": 9,
@@ -117,17 +120,17 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Le e final ne se prononce pas.",
-              "famille": "tomates",
-              "phrase": "J'ai acheté une tomate au marché."
+              ]
             },
             {
-              "mot": "une tartine",
               "syllabes": "u/ne tar/ti/ne",
               "pieges": [
                 10
               ],
+              "astuce": "Le e final ne se prononce pas.",
+              "famille": "tartines",
+              "phrase": "Maman prépare une tartine avec du beurre.",
+              "mot": "une tartine",
               "astucesLoupe": [
                 {
                   "debut": 10,
@@ -135,18 +138,18 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Le e final ne se prononce pas.",
-              "famille": "tartines",
-              "phrase": "Maman prépare une tartine avec du beurre."
+              ]
             },
             {
-              "mot": "un chou",
               "syllabes": "un chou",
               "pieges": [
                 3,
                 4
               ],
+              "astuce": "« ch » se prononce comme dans « chat ».",
+              "famille": "chouette",
+              "phrase": "Le jardinier plante un chou dans le potager.",
+              "mot": "un chou",
               "groupesLoupe": [
                 [
                   3,
@@ -160,10 +163,7 @@
                   "texte": "« ch » se prononce comme dans « chat ».",
                   "aValider": false
                 }
-              ],
-              "astuce": "« ch » se prononce comme dans « chat ».",
-              "famille": "chouette",
-              "phrase": "Le jardinier plante un chou dans le potager."
+              ]
             }
           ],
           "phrases": [
@@ -1163,7 +1163,6 @@
           "valide": true,
           "mots": [
             {
-              "mot": "la Côte d'Ivoire",
               "syllabes": "la Cô/te d'I/voi/re",
               "pieges": [
                 3,
@@ -1171,6 +1170,10 @@
                 10,
                 15
               ],
+              "astuce": "Attention à la majuscule. Le c fait le son [k] car il n’est pas devant e, i ou y. Attention à l'accent sur le ô. Attention à la majuscule. Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "Nous visitons la Côte d'Ivoire pendant les vacances.",
+              "mot": "la Côte d'Ivoire",
               "astucesLoupe": [
                 {
                   "debut": 3,
@@ -1196,13 +1199,9 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention à la majuscule. Le c fait le son [k] car il n’est pas devant e, i ou y. Attention à l'accent sur le ô. Attention à la majuscule. Le e final ne se prononce pas.",
-              "famille": "",
-              "phrase": "Nous visitons la Côte d'Ivoire pendant les vacances."
+              ]
             },
             {
-              "mot": "une fille",
               "syllabes": "u/ne fil/le",
               "pieges": [
                 5,
@@ -1210,6 +1209,10 @@
                 7,
                 8
               ],
+              "astuce": "Le i se prononce comme dans \"si\". Attention à la double consonne. Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "",
+              "mot": "une fille",
               "astucesLoupe": [
                 {
                   "debut": 5,
@@ -1229,17 +1232,17 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Le i se prononce comme dans \"si\". Attention à la double consonne. Le e final ne se prononce pas.",
-              "famille": "",
-              "phrase": ""
+              ]
             },
             {
-              "mot": "la vie",
               "syllabes": "la vie",
               "pieges": [
                 5
               ],
+              "astuce": "Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "La vie est pleine de surprises.",
+              "mot": "la vie",
               "astucesLoupe": [
                 {
                   "debut": 5,
@@ -1247,13 +1250,9 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Le e final ne se prononce pas.",
-              "famille": "",
-              "phrase": "La vie est pleine de surprises."
+              ]
             },
             {
-              "mot": "la bande dessinée",
               "syllabes": "la ban/de des/si/née",
               "pieges": [
                 7,
@@ -1262,6 +1261,10 @@
                 15,
                 16
               ],
+              "astuce": "Le e final ne se prononce pas. Attention à la double consonne. Attention à l'accent sur le é. Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "",
+              "mot": "la bande dessinée",
               "astucesLoupe": [
                 {
                   "debut": 7,
@@ -1287,13 +1290,9 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Le e final ne se prononce pas. Attention à la double consonne. Attention à l'accent sur le é. Le e final ne se prononce pas.",
-              "famille": "",
-              "phrase": ""
+              ]
             },
             {
-              "mot": "les parents",
               "syllabes": "les pa/rents",
               "pieges": [
                 7,
@@ -1301,6 +1300,10 @@
                 9,
                 10
               ],
+              "astuce": "Le en de trente (30). Le t ne se prononce pas. Attention au s muet à la fin.",
+              "famille": "parental",
+              "phrase": "Les parents préparent le dîner ce soir.",
+              "mot": "les parents",
               "astucesLoupe": [
                 {
                   "debut": 7,
@@ -1320,18 +1323,18 @@
                   "texte": "Attention au s muet à la fin.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Le en de trente (30). Le t ne se prononce pas. Attention au s muet à la fin.",
-              "famille": "parental",
-              "phrase": "Les parents préparent le dîner ce soir."
+              ]
             },
             {
-              "mot": "le frère",
               "syllabes": "le frè/re",
               "pieges": [
                 5,
                 7
               ],
+              "astuce": "Attention à l'accent sur le è. Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "",
+              "mot": "le frère",
               "astucesLoupe": [
                 {
                   "debut": 5,
@@ -1345,13 +1348,9 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention à l'accent sur le è. Le e final ne se prononce pas.",
-              "famille": "",
-              "phrase": ""
+              ]
             },
             {
-              "mot": "le temps",
               "syllabes": "le temps",
               "pieges": [
                 4,
@@ -1359,6 +1358,10 @@
                 6,
                 7
               ],
+              "astuce": "Attention à la règle MBP Le p est muet Attention au s muet à la fin.",
+              "famille": "",
+              "phrase": "Le temps change rapidement en montagne.",
+              "mot": "le temps",
               "groupesLoupe": [
                 [
                   4,
@@ -1390,26 +1393,26 @@
                   "texte": "Attention au s muet à la fin.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention à la règle MBP Le p est muet Attention au s muet à la fin.",
-              "famille": "",
-              "phrase": "Le temps change rapidement en montagne."
+              ]
             },
             {
-              "mot": "raconter",
               "syllabes": "ra/con/ter",
               "pieges": [],
-              "astucesLoupe": [],
               "astuce": "",
               "famille": "",
-              "phrase": "Je vais raconter une histoire amusante."
+              "phrase": "Je vais raconter une histoire amusante.",
+              "mot": "raconter",
+              "astucesLoupe": []
             },
             {
-              "mot": "habiter",
               "syllabes": "ha/bi/ter",
               "pieges": [
                 0
               ],
+              "astuce": "Le h est muet, on commence directement par le son [a].",
+              "famille": "habitation",
+              "phrase": "",
+              "mot": "habiter",
               "astucesLoupe": [
                 {
                   "debut": 0,
@@ -1417,26 +1420,26 @@
                   "texte": "Le h est muet, on commence directement par le son [a].",
                   "aValider": false
                 }
-              ],
-              "astuce": "Le h est muet, on commence directement par le son [a].",
-              "famille": "habitation",
-              "phrase": ""
+              ]
             },
             {
-              "mot": "se disputer",
               "syllabes": "se dis/pu/ter",
               "pieges": [],
-              "astucesLoupe": [],
               "astuce": "",
               "famille": "",
-              "phrase": "Ils vont se disputer à propos du jeu."
+              "phrase": "Ils vont se disputer à propos du jeu.",
+              "mot": "se disputer",
+              "astucesLoupe": []
             },
             {
-              "mot": "petit",
               "syllabes": "pe/tit",
               "pieges": [
                 4
               ],
+              "astuce": "Attention au t muet à la fin.",
+              "famille": "",
+              "phrase": "Le chaton est très petit et mignon.",
+              "mot": "petit",
               "astucesLoupe": [
                 {
                   "debut": 4,
@@ -1444,17 +1447,17 @@
                   "texte": "Attention au t muet à la fin.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention au t muet à la fin.",
-              "famille": "",
-              "phrase": "Le chaton est très petit et mignon."
+              ]
             },
             {
-              "mot": "tout",
               "syllabes": "tout",
               "pieges": [
                 3
               ],
+              "astuce": "Attention au t muet à la fin.",
+              "famille": "",
+              "phrase": "J'ai tout compris après l'explication.",
+              "mot": "tout",
               "astucesLoupe": [
                 {
                   "debut": 3,
@@ -1462,10 +1465,7 @@
                   "texte": "Attention au t muet à la fin.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention au t muet à la fin.",
-              "famille": "",
-              "phrase": "J'ai tout compris après l'explication."
+              ]
             }
           ],
           "phrases": [
@@ -1484,7 +1484,6 @@
           "valide": true,
           "mots": [
             {
-              "mot": "la fillette",
               "syllabes": "la fil/let/te",
               "pieges": [
                 5,
@@ -1493,6 +1492,10 @@
                 9,
                 10
               ],
+              "astuce": "Attention à la double consonne. Attention à la double consonne. Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "La fillette joue dans le jardin.",
+              "mot": "la fillette",
               "astucesLoupe": [
                 {
                   "debut": 5,
@@ -1512,17 +1515,17 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention à la double consonne. Attention à la double consonne. Le e final ne se prononce pas.",
-              "famille": "",
-              "phrase": "La fillette joue dans le jardin."
+              ]
             },
             {
-              "mot": "le bonbon",
               "syllabes": "le bon/bon",
               "pieges": [
                 5
               ],
+              "astuce": "attention, exception à la règle MBP",
+              "famille": "",
+              "phrase": "Le bonbon fond dans la bouche.",
+              "mot": "le bonbon",
               "astucesLoupe": [
                 {
                   "debut": 5,
@@ -1530,19 +1533,19 @@
                   "texte": "attention, exception à la règle MBP",
                   "aValider": false
                 }
-              ],
-              "astuce": "attention, exception à la règle MBP",
-              "famille": "",
-              "phrase": "Le bonbon fond dans la bouche."
+              ]
             },
             {
-              "mot": "la bêtise",
               "syllabes": "la bê/ti/se",
               "pieges": [
                 4,
                 7,
                 8
               ],
+              "astuce": "Attention à l'accent sur le ê. Le s fait le son [z] car il est entre deux voyelles. Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "La bêtise de l'enfant fait rire.",
+              "mot": "la bêtise",
               "astucesLoupe": [
                 {
                   "debut": 4,
@@ -1562,18 +1565,18 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention à l'accent sur le ê. Le s fait le son [z] car il est entre deux voyelles. Le e final ne se prononce pas.",
-              "famille": "",
-              "phrase": "La bêtise de l'enfant fait rire."
+              ]
             },
             {
-              "mot": "la peur",
               "syllabes": "la peur",
               "pieges": [
                 4,
                 5
               ],
+              "astuce": "attention au u muet.",
+              "famille": "",
+              "phrase": "La peur s'estompe avec le jour.",
+              "mot": "la peur",
               "groupesLoupe": [
                 [
                   4,
@@ -1587,18 +1590,18 @@
                   "texte": "attention au u muet.",
                   "aValider": false
                 }
-              ],
-              "astuce": "attention au u muet.",
-              "famille": "",
-              "phrase": "La peur s'estompe avec le jour."
+              ]
             },
             {
-              "mot": "le caractère",
               "syllabes": "le ca/rac/tè/re",
               "pieges": [
                 9,
                 11
               ],
+              "astuce": "Attention à l'accent sur le è. Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "Le caractère du héros est courageux.",
+              "mot": "le caractère",
               "astucesLoupe": [
                 {
                   "debut": 9,
@@ -1612,13 +1615,9 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention à l'accent sur le è. Le e final ne se prononce pas.",
-              "famille": "",
-              "phrase": "Le caractère du héros est courageux."
+              ]
             },
             {
-              "mot": "l'enfance",
               "syllabes": "l'en/fa/nce",
               "pieges": [
                 2,
@@ -1628,6 +1627,10 @@
                 7,
                 8
               ],
+              "astuce": "Le en de trente (30). Le an de quarante (40). Le c fait le son [s] car il est devant e, i ou y. Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "L'enfance est pleine de découvertes.",
+              "mot": "l'enfance",
               "astucesLoupe": [
                 {
                   "debut": 2,
@@ -1653,13 +1656,9 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Le en de trente (30). Le an de quarante (40). Le c fait le son [s] car il est devant e, i ou y. Le e final ne se prononce pas.",
-              "famille": "",
-              "phrase": "L'enfance est pleine de découvertes."
+              ]
             },
             {
-              "mot": "un auteur",
               "syllabes": "un au/teur",
               "pieges": [
                 3,
@@ -1667,6 +1666,10 @@
                 6,
                 7
               ],
+              "astuce": "Au se prononce [o] attention au u muet.",
+              "famille": "autrice",
+              "phrase": "Un auteur écrit un nouveau roman.",
+              "mot": "un auteur",
               "groupesLoupe": [
                 [
                   3,
@@ -1690,13 +1693,9 @@
                   "texte": "attention au u muet.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Au se prononce [o] attention au u muet.",
-              "famille": "autrice",
-              "phrase": "Un auteur écrit un nouveau roman."
+              ]
             },
             {
-              "mot": "une autrice",
               "syllabes": "u/ne au/tri/ce",
               "pieges": [
                 4,
@@ -1704,6 +1703,10 @@
                 9,
                 10
               ],
+              "astuce": "Au se prononce [o] Le c fait le son [s] car il est devant e, i ou y. Le e final ne se prononce pas.",
+              "famille": "auteur",
+              "phrase": "Une autrice publie un conte merveilleux.",
+              "mot": "une autrice",
               "astucesLoupe": [
                 {
                   "debut": 4,
@@ -1723,27 +1726,27 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Au se prononce [o] Le c fait le son [s] car il est devant e, i ou y. Le e final ne se prononce pas.",
-              "famille": "auteur",
-              "phrase": "Une autrice publie un conte merveilleux."
+              ]
             },
             {
-              "mot": "adorer",
               "syllabes": "a/do/rer",
               "pieges": [],
-              "astucesLoupe": [],
               "astuce": "",
               "famille": "",
-              "phrase": ""
+              "phrase": "",
+              "mot": "adorer",
+              "astucesLoupe": []
             },
             {
-              "mot": "drôle",
               "syllabes": "drôle",
               "pieges": [
                 2,
                 4
               ],
+              "astuce": "Attention à l'accent sur le ô. Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "Ce clown est vraiment drôle.",
+              "mot": "drôle",
               "astucesLoupe": [
                 {
                   "debut": 2,
@@ -1757,19 +1760,19 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention à l'accent sur le ô. Le e final ne se prononce pas.",
-              "famille": "",
-              "phrase": "Ce clown est vraiment drôle."
+              ]
             },
             {
-              "mot": "rien",
               "syllabes": "rien",
               "pieges": [
                 1,
                 2,
                 3
               ],
+              "astuce": "ien comme dans chien",
+              "famille": "",
+              "phrase": "Il ne reste rien dans le panier.",
+              "mot": "rien",
               "groupesLoupe": [
                 [
                   1,
@@ -1784,10 +1787,7 @@
                   "texte": "ien comme dans chien",
                   "aValider": false
                 }
-              ],
-              "astuce": "ien comme dans chien",
-              "famille": "",
-              "phrase": "Il ne reste rien dans le panier."
+              ]
             }
           ],
           "phrases": [
@@ -1807,20 +1807,23 @@
           "valide": true,
           "mots": [
             {
-              "mot": "le soir",
               "syllabes": "le soir",
               "pieges": [],
-              "astucesLoupe": [],
               "astuce": "",
               "famille": "",
-              "phrase": "Le soir, les étoiles brillent dans le ciel."
+              "phrase": "Le soir, les étoiles brillent dans le ciel.",
+              "mot": "le soir",
+              "astucesLoupe": []
             },
             {
-              "mot": "le feu",
               "syllabes": "le feu",
               "pieges": [
                 5
               ],
+              "astuce": "attention au U muet",
+              "famille": "",
+              "phrase": "Le feu crépite dans la cheminée chaude.",
+              "mot": "le feu",
               "astucesLoupe": [
                 {
                   "debut": 5,
@@ -1828,19 +1831,19 @@
                   "texte": "attention au U muet",
                   "aValider": false
                 }
-              ],
-              "astuce": "attention au U muet",
-              "famille": "",
-              "phrase": "Le feu crépite dans la cheminée chaude."
+              ]
             },
             {
-              "mot": "le cousin",
               "syllabes": "le cou/sin",
               "pieges": [
                 6,
                 7,
                 8
               ],
+              "astuce": "Le s fait le son [z] car il est entre deux voyelles. in de lapin",
+              "famille": "",
+              "phrase": "Le cousin vient jouer avec nous après l'école.",
+              "mot": "le cousin",
               "groupesLoupe": [
                 [
                   6
@@ -1863,13 +1866,9 @@
                   "texte": "in de lapin",
                   "aValider": false
                 }
-              ],
-              "astuce": "Le s fait le son [z] car il est entre deux voyelles. in de lapin",
-              "famille": "",
-              "phrase": "Le cousin vient jouer avec nous après l'école."
+              ]
             },
             {
-              "mot": "un grand-père",
               "syllabes": "un grand-pè/re",
               "pieges": [
                 5,
@@ -1878,6 +1877,10 @@
                 10,
                 12
               ],
+              "astuce": "Le an de quarante (40). le d est muet Attention à l'accent sur le è. Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "Un grand-père raconte toujours de belles histoires.",
+              "mot": "un grand-père",
               "astucesLoupe": [
                 {
                   "debut": 5,
@@ -1903,18 +1906,18 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Le an de quarante (40). le d est muet Attention à l'accent sur le è. Le e final ne se prononce pas.",
-              "famille": "",
-              "phrase": "Un grand-père raconte toujours de belles histoires."
+              ]
             },
             {
-              "mot": "une histoire",
               "syllabes": "u/ne his/toi/re",
               "pieges": [
                 4,
                 11
               ],
+              "astuce": "Le H est muet au début d'un mot. Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "Une histoire magique commence sous la lune.",
+              "mot": "une histoire",
               "astucesLoupe": [
                 {
                   "debut": 4,
@@ -1928,13 +1931,9 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Le H est muet au début d'un mot. Le e final ne se prononce pas.",
-              "famille": "",
-              "phrase": "Une histoire magique commence sous la lune."
+              ]
             },
             {
-              "mot": "un enfant",
               "syllabes": "un en/fant",
               "pieges": [
                 3,
@@ -1943,6 +1942,10 @@
                 7,
                 8
               ],
+              "astuce": "Le en de trente (30). Le an de quarante (40). Attention au t muet à la fin.",
+              "famille": "",
+              "phrase": "Un enfant dessine un grand arc-en-ciel.",
+              "mot": "un enfant",
               "astucesLoupe": [
                 {
                   "debut": 3,
@@ -1962,26 +1965,26 @@
                   "texte": "Attention au t muet à la fin.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Le en de trente (30). Le an de quarante (40). Attention au t muet à la fin.",
-              "famille": "",
-              "phrase": "Un enfant dessine un grand arc-en-ciel."
+              ]
             },
             {
-              "mot": "se retrouver",
               "syllabes": "se re/trou/ver",
               "pieges": [],
-              "astucesLoupe": [],
               "astuce": "",
               "famille": "",
-              "phrase": "Nous allons se retrouver au parc demain."
+              "phrase": "Nous allons se retrouver au parc demain.",
+              "mot": "se retrouver",
+              "astucesLoupe": []
             },
             {
-              "mot": "écouter",
               "syllabes": "é/cou/ter",
               "pieges": [
                 0
               ],
+              "astuce": "Attention à l'accent sur le é.",
+              "famille": "",
+              "phrase": "Il faut écouter le chant des oiseaux le matin.",
+              "mot": "écouter",
               "astucesLoupe": [
                 {
                   "debut": 0,
@@ -1989,13 +1992,9 @@
                   "texte": "Attention à l'accent sur le é.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention à l'accent sur le é.",
-              "famille": "",
-              "phrase": "Il faut écouter le chant des oiseaux le matin."
+              ]
             },
             {
-              "mot": "passionner",
               "syllabes": "pas/sion/ner",
               "pieges": [
                 2,
@@ -2003,6 +2002,10 @@
                 6,
                 7
               ],
+              "astuce": "Attention à la double consonne. Attention à la double consonne.",
+              "famille": "",
+              "phrase": "Ce livre peut passionner tous les lecteurs.",
+              "mot": "passionner",
               "astucesLoupe": [
                 {
                   "debut": 2,
@@ -2016,18 +2019,18 @@
                   "texte": "Attention à la double consonne.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention à la double consonne. Attention à la double consonne.",
-              "famille": "",
-              "phrase": "Ce livre peut passionner tous les lecteurs."
+              ]
             },
             {
-              "mot": "vieux",
               "syllabes": "vieux",
               "pieges": [
                 3,
                 4
               ],
+              "astuce": "Le U est muet Attention au x muet à la fin.",
+              "famille": "",
+              "phrase": "Le vieux chêne garde les souvenirs du village.",
+              "mot": "vieux",
               "astucesLoupe": [
                 {
                   "debut": 3,
@@ -2041,10 +2044,7 @@
                   "texte": "Attention au x muet à la fin.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Le U est muet Attention au x muet à la fin.",
-              "famille": "",
-              "phrase": "Le vieux chêne garde les souvenirs du village."
+              ]
             }
           ],
           "phrases": [
@@ -2054,6 +2054,642 @@
             "Une histoire passionner le petit enfant qui se retrouve près du feu.",
             "Le feu éclaire le soir et le grand-père écoute l'histoire avec attention.",
             "Le cousin et le grand-père se retrouvent autour du feu, écoutant une histoire."
+          ],
+          "etapes": {}
+        },
+        {
+          "id": "l-mx3keilu9af",
+          "titre": "Toutankhamon",
+          "valide": true,
+          "mots": [
+            {
+              "mot": "l'Egypte",
+              "syllabes": "l'E/gy/pte",
+              "pieges": [
+                2,
+                3,
+                4,
+                7
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 2,
+                  "lettres": "E",
+                  "texte": "Attention à la majuscule.",
+                  "aValider": false
+                },
+                {
+                  "debut": 3,
+                  "lettres": "g",
+                  "texte": "Le g fait le son [j] car il est devant e, i ou y.",
+                  "aValider": false
+                },
+                {
+                  "debut": 4,
+                  "lettres": "y",
+                  "texte": "y se prononce [i] dans Egypte.",
+                  "aValider": false
+                },
+                {
+                  "debut": 7,
+                  "lettres": "e",
+                  "texte": "Le e final ne se prononce pas.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention à la majuscule. Le g fait le son [j] car il est devant e, i ou y. y se prononce [i] dans Egypte. Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "L'explorateur visite l'Egypte pendant les vacances d'été."
+            },
+            {
+              "mot": "un dieu",
+              "syllabes": "un dieu",
+              "pieges": [
+                6
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 6,
+                  "lettres": "u",
+                  "texte": "u muet",
+                  "aValider": false
+                }
+              ],
+              "astuce": "u muet",
+              "famille": "",
+              "phrase": "Dans le temple, on rend hommage à un dieu ancien."
+            },
+            {
+              "mot": "la mort",
+              "syllabes": "la mort",
+              "pieges": [
+                6
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 6,
+                  "lettres": "t",
+                  "texte": "Attention au t muet à la fin.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention au t muet à la fin.",
+              "famille": "",
+              "phrase": "Les enfants apprennent que la mort fait partie de la vie."
+            },
+            {
+              "mot": "le voyage",
+              "syllabes": "le voya/ge",
+              "pieges": [
+                5,
+                7,
+                8
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 5,
+                  "lettres": "y",
+                  "texte": "y se prononce [i] dans voyage.",
+                  "aValider": false
+                },
+                {
+                  "debut": 7,
+                  "lettres": "g",
+                  "texte": "Le g fait le son [j] car il est devant e, i ou y.",
+                  "aValider": false
+                },
+                {
+                  "debut": 8,
+                  "lettres": "e",
+                  "texte": "Le e final ne se prononce pas.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "y se prononce [i] dans voyage. Le g fait le son [j] car il est devant e, i ou y. Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "Le voyage en train nous a fait découvrir de nouveaux paysages."
+            },
+            {
+              "mot": "la vie",
+              "syllabes": "la vie",
+              "pieges": [
+                5
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 5,
+                  "lettres": "e",
+                  "texte": "Le e final ne se prononce pas.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "Chaque jour, la vie offre de petites surprises inattendues."
+            },
+            {
+              "mot": "le seuil",
+              "syllabes": "le seuil",
+              "pieges": [
+                5
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 5,
+                  "lettres": "u",
+                  "texte": "u muet",
+                  "aValider": false
+                }
+              ],
+              "astuce": "u muet",
+              "famille": "",
+              "phrase": ""
+            },
+            {
+              "mot": "le corps",
+              "syllabes": "le corps",
+              "pieges": [
+                6,
+                7
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 6,
+                  "lettres": "p",
+                  "texte": "p muet",
+                  "aValider": false
+                },
+                {
+                  "debut": 7,
+                  "lettres": "s",
+                  "texte": "Attention au s muet à la fin.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "p muet Attention au s muet à la fin.",
+              "famille": "",
+              "phrase": "Le médecin examine le corps pour détecter la maladie."
+            },
+            {
+              "mot": "abriter",
+              "syllabes": "a/bri/ter",
+              "pieges": [],
+              "astucesLoupe": [],
+              "astuce": "",
+              "famille": "",
+              "phrase": "Cette petite maison sert à abriter les oiseaux blessés."
+            },
+            {
+              "mot": "penser",
+              "syllabes": "pen/ser",
+              "pieges": [],
+              "astucesLoupe": [],
+              "astuce": "",
+              "famille": "",
+              "phrase": "Il faut toujours prendre le temps de bien penser."
+            },
+            {
+              "mot": "pareil",
+              "syllabes": "pa/reil",
+              "pieges": [
+                3,
+                4,
+                5
+              ],
+              "groupesLoupe": [
+                [
+                  3,
+                  4,
+                  5
+                ]
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 3,
+                  "lettres": "eil",
+                  "texte": "eil se prononce [ɛj]",
+                  "aValider": false
+                }
+              ],
+              "astuce": "eil se prononce [ɛj]",
+              "famille": "",
+              "phrase": "Ce dessin est pareil à celui que j'ai vu hier."
+            },
+            {
+              "mot": "pareille",
+              "syllabes": "pa/reille",
+              "pieges": [
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "groupesLoupe": [
+                [
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 3,
+                  "lettres": "eille",
+                  "texte": "eille se prononce [ɛj]",
+                  "aValider": false
+                }
+              ],
+              "astuce": "eille se prononce [ɛj]",
+              "famille": "",
+              "phrase": "Cette robe est pareille à celle de ma sœur."
+            },
+            {
+              "mot": "éternel",
+              "syllabes": "é/ter/nel",
+              "pieges": [
+                0
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 0,
+                  "lettres": "é",
+                  "texte": "Attention à l'accent sur le é.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention à l'accent sur le é.",
+              "famille": "",
+              "phrase": "L'amour d'une mère est éternel et inconditionnel."
+            },
+            {
+              "mot": "éternelle",
+              "syllabes": "é/ter/nel/le",
+              "pieges": [
+                0,
+                6,
+                7,
+                8
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 0,
+                  "lettres": "é",
+                  "texte": "Attention à l'accent sur le é.",
+                  "aValider": false
+                },
+                {
+                  "debut": 6,
+                  "lettres": "ll",
+                  "texte": "Attention à la double consonne.",
+                  "aValider": false
+                },
+                {
+                  "debut": 8,
+                  "lettres": "e",
+                  "texte": "Le e final ne se prononce pas.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention à l'accent sur le é. Attention à la double consonne. Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "La beauté de la nature reste éternelle malgré le temps."
+            },
+            {
+              "mot": "vers",
+              "syllabes": "vers",
+              "pieges": [
+                3
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 3,
+                  "lettres": "s",
+                  "texte": "Attention au s muet à la fin.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention au s muet à la fin.",
+              "famille": "",
+              "phrase": "Il a écrit un poème en vers simples et clairs."
+            }
+          ],
+          "phrases": [
+            "Le pharaon visite l'Egypte et découvre un dieu mystérieux.",
+            "Dans la nuit, la mort veille près du vieux temple.",
+            "Le voyage du jeune prince mène vers le seuil sacré.",
+            "Il protège le corps du roi qu'il faut abriter de pierre.",
+            "Chaque jour, il doit penser à la vie éternelle.",
+            "Le soleil brille, mais le temps reste éternel et immuable.",
+            "Sous la lune, la lumière reste pareille, même si tout change."
+          ],
+          "etapes": {}
+        },
+        {
+          "id": "l-mx3kosc0jop",
+          "titre": "Toutankhamon - 2",
+          "valide": true,
+          "mots": [
+            {
+              "mot": "une tombe",
+              "syllabes": "u/ne tom/be",
+              "pieges": [
+                6,
+                8
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 6,
+                  "lettres": "m",
+                  "texte": "règle MBP",
+                  "aValider": false
+                },
+                {
+                  "debut": 8,
+                  "lettres": "e",
+                  "texte": "Le e final ne se prononce pas.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "règle MBP Le e final ne se prononce pas.",
+              "famille": "tomber",
+              "phrase": "Une tombe se trouve dans le cimetière."
+            },
+            {
+              "mot": "un objet",
+              "syllabes": "un ob/jet",
+              "pieges": [
+                6,
+                7
+              ],
+              "groupesLoupe": [
+                [
+                  6,
+                  7
+                ]
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 6,
+                  "lettres": "et",
+                  "texte": "Dans objet, le groupe \"et\" se prononce \"é\".",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Dans objet, le groupe \"et\" se prononce \"é\".",
+              "famille": "",
+              "phrase": "Il a trouvé un objet précieux."
+            },
+            {
+              "mot": "le réveil",
+              "syllabes": "le ré/veil",
+              "pieges": [
+                4,
+                6,
+                7,
+                8
+              ],
+              "groupesLoupe": [
+                [
+                  4
+                ],
+                [
+                  6,
+                  7,
+                  8
+                ]
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 4,
+                  "lettres": "é",
+                  "texte": "Attention à l'accent sur le é.",
+                  "aValider": false
+                },
+                {
+                  "debut": 6,
+                  "lettres": "eil",
+                  "texte": "nom masculin",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention à l'accent sur le é. nom masculin",
+              "famille": "",
+              "phrase": "Le réveil sonne chaque matin."
+            },
+            {
+              "mot": "montrer",
+              "syllabes": "mon/trer",
+              "pieges": [],
+              "astucesLoupe": [],
+              "astuce": "",
+              "famille": "",
+              "phrase": "Je vais montrer mon dessin."
+            },
+            {
+              "mot": "trouver",
+              "syllabes": "trou/ver",
+              "pieges": [],
+              "astucesLoupe": [],
+              "astuce": "",
+              "famille": "",
+              "phrase": "Nous devons trouver la solution."
+            },
+            {
+              "mot": "personnel",
+              "syllabes": "per/son/nel",
+              "pieges": [
+                5,
+                6
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 5,
+                  "lettres": "nn",
+                  "texte": "Attention à la double consonne.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention à la double consonne.",
+              "famille": "",
+              "phrase": "Ce problème est personnel."
+            },
+            {
+              "mot": "personnelle",
+              "syllabes": "per/son/nel/le",
+              "pieges": [
+                5,
+                6,
+                8,
+                9,
+                10
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 5,
+                  "lettres": "nn",
+                  "texte": "Attention à la double consonne.",
+                  "aValider": false
+                },
+                {
+                  "debut": 8,
+                  "lettres": "ll",
+                  "texte": "Attention à la double consonne.",
+                  "aValider": false
+                },
+                {
+                  "debut": 10,
+                  "lettres": "e",
+                  "texte": "Le e final ne se prononce pas.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention à la double consonne. Attention à la double consonne. Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "Cette décision est personnelle."
+            },
+            {
+              "mot": "plein",
+              "syllabes": "plein",
+              "pieges": [
+                2,
+                3,
+                4
+              ],
+              "groupesLoupe": [
+                [
+                  2,
+                  3,
+                  4
+                ]
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 2,
+                  "lettres": "ein",
+                  "texte": "Le groupe \"ein\" se prononce comme le son [ɛ̃]",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Le groupe \"ein\" se prononce comme le son [ɛ̃]",
+              "famille": "",
+              "phrase": "Le verre est plein d'eau."
+            },
+            {
+              "mot": "pleine",
+              "syllabes": "plei/ne",
+              "pieges": [
+                2,
+                3,
+                5
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 2,
+                  "lettres": "ei",
+                  "texte": "Le groupe \"ei\" se prononce [ɛ] comme dans \"seine\".",
+                  "aValider": false
+                },
+                {
+                  "debut": 5,
+                  "lettres": "e",
+                  "texte": "Le e final ne se prononce pas.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Le groupe \"ei\" se prononce [ɛ] comme dans \"seine\". Le e final ne se prononce pas.",
+              "famille": "plein",
+              "phrase": "La boîte est pleine de bonbons."
+            },
+            {
+              "mot": "toujours",
+              "syllabes": "tou/jours",
+              "pieges": [
+                7
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 7,
+                  "lettres": "s",
+                  "texte": "Attention au s muet à la fin.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention au s muet à la fin.",
+              "famille": "",
+              "phrase": "Il vient toujours à l'heure."
+            },
+            {
+              "mot": "afin que",
+              "syllabes": "a/fin que",
+              "pieges": [
+                2,
+                3,
+                7
+              ],
+              "groupesLoupe": [
+                [
+                  2,
+                  3
+                ],
+                [
+                  7
+                ]
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 2,
+                  "lettres": "in",
+                  "texte": "Le groupe \"in\" de lapin",
+                  "aValider": false
+                },
+                {
+                  "debut": 7,
+                  "lettres": "e",
+                  "texte": "Le e final ne se prononce pas.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Le groupe \"in\" de lapin Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "Il travaille afin que tout réussisse."
+            },
+            {
+              "mot": "dès",
+              "syllabes": "dès",
+              "pieges": [
+                1,
+                2
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 1,
+                  "lettres": "è",
+                  "texte": "Attention à l'accent sur le è.",
+                  "aValider": false
+                },
+                {
+                  "debut": 2,
+                  "lettres": "s",
+                  "texte": "Attention au s muet à la fin.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention à l'accent sur le è. Attention au s muet à la fin.",
+              "famille": "",
+              "phrase": "Nous partons dès le matin."
+            }
+          ],
+          "phrases": [
+            "Il faut montrer la carte pour aider les enfants à trouver le trésor.",
+            "Nous ouvrons une tombe ancienne dès le matin, toujours avec respect.",
+            "Le musée expose une chose précieuse, personnelle et pleine d'histoire.",
+            "Le réveil sonne tôt afin que les archéologues arrivent plein d'énergie.",
+            "Chaque chercheur garde son carnet personnel pour noter chaque découverte.",
+            "Les enfants restent toujours éveillés, même quand la lune est pleine.",
+            "Après le déjeuner, nous devons trouver le secret afin que tout soit clair."
           ],
           "etapes": {}
         }
@@ -2084,5 +2720,5 @@
       "listes": []
     }
   ],
-  "publieLe": "2026-11-22T14:43:44.878Z"
+  "publieLe": "2026-11-30T18:05:33.646Z"
 }
