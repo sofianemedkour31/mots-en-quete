@@ -181,11 +181,14 @@
           "valide": true,
           "mots": [
             {
-              "mot": "je suis",
               "syllabes": "je suis",
               "pieges": [
                 6
               ],
+              "astuce": "Attention au s muet à la fin.",
+              "famille": "",
+              "phrase": "Je suis content d'apprendre chaque jour.",
+              "mot": "je suis",
               "astucesLoupe": [
                 {
                   "debut": 6,
@@ -193,17 +196,17 @@
                   "texte": "Attention au s muet à la fin.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention au s muet à la fin.",
-              "famille": "",
-              "phrase": "Je suis content d'apprendre chaque jour."
+              ]
             },
             {
-              "mot": "un pré",
               "syllabes": "un pré",
               "pieges": [
                 5
               ],
+              "astuce": "Attention à l'accent sur le é.",
+              "famille": "",
+              "phrase": "Un pré verdoyant s'étend derrière la ferme.",
+              "mot": "un pré",
               "astucesLoupe": [
                 {
                   "debut": 5,
@@ -211,40 +214,40 @@
                   "texte": "Attention à l'accent sur le é.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention à l'accent sur le é.",
-              "famille": "",
-              "phrase": "Un pré verdoyant s'étend derrière la ferme."
+              ]
             },
             {
-              "mot": "j'ai vu",
               "syllabes": "j'ai vu",
               "pieges": [
                 2,
                 3
               ],
-              "astucesLoupe": [],
               "astuce": "",
               "famille": "",
-              "phrase": "J'ai vu un papillon bleu dans le jardin."
+              "phrase": "J'ai vu un papillon bleu dans le jardin.",
+              "mot": "j'ai vu",
+              "astucesLoupe": []
             },
             {
-              "mot": "un mouton",
               "syllabes": "un mou/ton",
               "pieges": [],
-              "astucesLoupe": [],
               "astuce": "",
               "famille": "",
-              "phrase": "Un mouton blanc broutait paisiblement l'herbe."
+              "phrase": "Un mouton blanc broutait paisiblement l'herbe.",
+              "mot": "un mouton",
+              "astucesLoupe": []
             },
             {
-              "mot": "belle",
               "syllabes": "bel/le",
               "pieges": [
                 2,
                 3,
                 4
               ],
+              "astuce": "Attention à la double consonne. Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "Cette fleur est vraiment très belle aujourd'hui.",
+              "mot": "belle",
               "astucesLoupe": [
                 {
                   "debut": 2,
@@ -258,17 +261,17 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention à la double consonne. Le e final ne se prononce pas.",
-              "famille": "",
-              "phrase": "Cette fleur est vraiment très belle aujourd'hui."
+              ]
             },
             {
-              "mot": "tulipe",
               "syllabes": "tu/li/pe",
               "pieges": [
                 5
               ],
+              "astuce": "Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "La tulipe rouge éclaire la table du salon.",
+              "mot": "tulipe",
               "astucesLoupe": [
                 {
                   "debut": 5,
@@ -276,17 +279,17 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Le e final ne se prononce pas.",
-              "famille": "",
-              "phrase": "La tulipe rouge éclaire la table du salon."
+              ]
             },
             {
-              "mot": "les chatons",
               "syllabes": "les cha/tons",
               "pieges": [
                 10
               ],
+              "astuce": "Attention au s muet à la fin.",
+              "famille": "",
+              "phrase": "Les chatons jouent joyeusement avec une pelote.",
+              "mot": "les chatons",
               "astucesLoupe": [
                 {
                   "debut": 10,
@@ -294,18 +297,18 @@
                   "texte": "Attention au s muet à la fin.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention au s muet à la fin.",
-              "famille": "",
-              "phrase": "Les chatons jouent joyeusement avec une pelote."
+              ]
             },
             {
-              "mot": "près",
               "syllabes": "près",
               "pieges": [
                 2,
                 3
               ],
+              "astuce": "Attention à l'accent sur le è. Attention au s muet à la fin.",
+              "famille": "",
+              "phrase": "Le parc est près de notre école.",
+              "mot": "près",
               "astucesLoupe": [
                 {
                   "debut": 2,
@@ -319,17 +322,17 @@
                   "texte": "Attention au s muet à la fin.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention à l'accent sur le è. Attention au s muet à la fin.",
-              "famille": "",
-              "phrase": "Le parc est près de notre école."
+              ]
             },
             {
-              "mot": "puis",
               "syllabes": "puis",
               "pieges": [
                 3
               ],
+              "astuce": "Attention au s muet à la fin.",
+              "famille": "",
+              "phrase": "Je mange, puis je lis un livre.",
+              "mot": "puis",
               "astucesLoupe": [
                 {
                   "debut": 3,
@@ -337,19 +340,19 @@
                   "texte": "Attention au s muet à la fin.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Attention au s muet à la fin.",
-              "famille": "",
-              "phrase": "Je mange, puis je lis un livre."
+              ]
             },
             {
-              "mot": "je vais",
               "syllabes": "je vais",
               "pieges": [
                 4,
                 5,
                 6
               ],
+              "astuce": "Le groupe 'ai' se prononce [è] Attention au s muet à la fin.",
+              "famille": "",
+              "phrase": "Je vais à la bibliothèque après la récréation.",
+              "mot": "je vais",
               "astucesLoupe": [
                 {
                   "debut": 4,
@@ -363,19 +366,19 @@
                   "texte": "Attention au s muet à la fin.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Le groupe 'ai' se prononce [è] Attention au s muet à la fin.",
-              "famille": "",
-              "phrase": "Je vais à la bibliothèque après la récréation."
+              ]
             },
             {
-              "mot": "maison",
               "syllabes": "mai/son",
               "pieges": [
                 1,
                 2,
                 3
               ],
+              "astuce": "Le groupe 'ai' se prononce [è] Le s fait le son [z] car il est entre deux voyelles.",
+              "famille": "",
+              "phrase": "La maison rouge se trouve au bout de la rue.",
+              "mot": "maison",
               "astucesLoupe": [
                 {
                   "debut": 1,
@@ -389,17 +392,17 @@
                   "texte": "Le s fait le son [z] car il est entre deux voyelles.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Le groupe 'ai' se prononce [è] Le s fait le son [z] car il est entre deux voyelles.",
-              "famille": "",
-              "phrase": "La maison rouge se trouve au bout de la rue."
+              ]
             },
             {
-              "mot": "boire",
               "syllabes": "boi/re",
               "pieges": [
                 4
               ],
+              "astuce": "Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "Il faut boire de l'eau chaque jour.",
+              "mot": "boire",
               "astucesLoupe": [
                 {
                   "debut": 4,
@@ -407,17 +410,17 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Le e final ne se prononce pas.",
-              "famille": "",
-              "phrase": "Il faut boire de l'eau chaque jour."
+              ]
             },
             {
-              "mot": "la soupe",
               "syllabes": "la sou/pe",
               "pieges": [
                 7
               ],
+              "astuce": "Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "La soupe chaude réchauffe les enfants en hiver.",
+              "mot": "la soupe",
               "astucesLoupe": [
                 {
                   "debut": 7,
@@ -425,10 +428,7 @@
                   "texte": "Le e final ne se prononce pas.",
                   "aValider": false
                 }
-              ],
-              "astuce": "Le e final ne se prononce pas.",
-              "famille": "",
-              "phrase": "La soupe chaude réchauffe les enfants en hiver."
+              ]
             }
           ],
           "phrases": [],
@@ -438,7 +438,7 @@
     },
     {
       "id": 2,
-      "nom": "Monde de Firdaws",
+      "nom": "Firdaws & Zeliha",
       "couleur": "jaune",
       "reglages": {
         "niveau": "CE2",
@@ -2979,5 +2979,5 @@
       "listes": []
     }
   ],
-  "publieLe": "2026-11-30T18:13:22.586Z"
+  "publieLe": "2026-11-30T19:01:51.603Z"
 }
