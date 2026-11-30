@@ -174,6 +174,279 @@
             "La soupe a un chou et une tomate."
           ],
           "etapes": {}
+        },
+        {
+          "id": "l-mx3kwpt6cny",
+          "titre": "Dictée 3",
+          "valide": true,
+          "mots": [
+            {
+              "mot": "je suis",
+              "syllabes": "je suis",
+              "pieges": [
+                6
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 6,
+                  "lettres": "s",
+                  "texte": "Attention au s muet à la fin.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention au s muet à la fin.",
+              "famille": "",
+              "phrase": "Je suis content d'apprendre chaque jour."
+            },
+            {
+              "mot": "un pré",
+              "syllabes": "un pré",
+              "pieges": [
+                5
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 5,
+                  "lettres": "é",
+                  "texte": "Attention à l'accent sur le é.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention à l'accent sur le é.",
+              "famille": "",
+              "phrase": "Un pré verdoyant s'étend derrière la ferme."
+            },
+            {
+              "mot": "j'ai vu",
+              "syllabes": "j'ai vu",
+              "pieges": [
+                1,
+                2,
+                3
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 1,
+                  "lettres": "'",
+                  "texte": "L'apostrophe remplace la lettre qui a disparu.",
+                  "aValider": false
+                },
+                {
+                  "debut": 2,
+                  "lettres": "ai",
+                  "texte": "Le groupe 'ai' se prononce comme [e]",
+                  "aValider": false
+                }
+              ],
+              "astuce": "L'apostrophe remplace la lettre qui a disparu. Le groupe 'ai' se prononce comme [e]",
+              "famille": "",
+              "phrase": "J'ai vu un papillon bleu dans le jardin."
+            },
+            {
+              "mot": "un mouton",
+              "syllabes": "un mou/ton",
+              "pieges": [],
+              "astucesLoupe": [],
+              "astuce": "",
+              "famille": "",
+              "phrase": "Un mouton blanc broutait paisiblement l'herbe."
+            },
+            {
+              "mot": "belle",
+              "syllabes": "bel/le",
+              "pieges": [
+                2,
+                3,
+                4
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 2,
+                  "lettres": "ll",
+                  "texte": "Attention à la double consonne.",
+                  "aValider": false
+                },
+                {
+                  "debut": 4,
+                  "lettres": "e",
+                  "texte": "Le e final ne se prononce pas.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention à la double consonne. Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "Cette fleur est vraiment très belle aujourd'hui."
+            },
+            {
+              "mot": "tulipe",
+              "syllabes": "tu/li/pe",
+              "pieges": [
+                5
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 5,
+                  "lettres": "e",
+                  "texte": "Le e final ne se prononce pas.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "La tulipe rouge éclaire la table du salon."
+            },
+            {
+              "mot": "les chatons",
+              "syllabes": "les cha/tons",
+              "pieges": [
+                10
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 10,
+                  "lettres": "s",
+                  "texte": "Attention au s muet à la fin.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention au s muet à la fin.",
+              "famille": "",
+              "phrase": "Les chatons jouent joyeusement avec une pelote."
+            },
+            {
+              "mot": "près",
+              "syllabes": "près",
+              "pieges": [
+                2,
+                3
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 2,
+                  "lettres": "è",
+                  "texte": "Attention à l'accent sur le è.",
+                  "aValider": false
+                },
+                {
+                  "debut": 3,
+                  "lettres": "s",
+                  "texte": "Attention au s muet à la fin.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention à l'accent sur le è. Attention au s muet à la fin.",
+              "famille": "",
+              "phrase": "Le parc est près de notre école."
+            },
+            {
+              "mot": "puis",
+              "syllabes": "puis",
+              "pieges": [
+                3
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 3,
+                  "lettres": "s",
+                  "texte": "Attention au s muet à la fin.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention au s muet à la fin.",
+              "famille": "",
+              "phrase": "Je mange, puis je lis un livre."
+            },
+            {
+              "mot": "je vais",
+              "syllabes": "je vais",
+              "pieges": [
+                4,
+                5,
+                6
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 4,
+                  "lettres": "ai",
+                  "texte": "Le groupe 'ai' se prononce [è]",
+                  "aValider": false
+                },
+                {
+                  "debut": 6,
+                  "lettres": "s",
+                  "texte": "Attention au s muet à la fin.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Le groupe 'ai' se prononce [è] Attention au s muet à la fin.",
+              "famille": "",
+              "phrase": "Je vais à la bibliothèque après la récréation."
+            },
+            {
+              "mot": "maison",
+              "syllabes": "mai/son",
+              "pieges": [
+                1,
+                2,
+                3
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 1,
+                  "lettres": "ai",
+                  "texte": "Le groupe 'ai' se prononce [è]",
+                  "aValider": false
+                },
+                {
+                  "debut": 3,
+                  "lettres": "s",
+                  "texte": "Le s fait le son [z] car il est entre deux voyelles.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Le groupe 'ai' se prononce [è] Le s fait le son [z] car il est entre deux voyelles.",
+              "famille": "",
+              "phrase": "La maison rouge se trouve au bout de la rue."
+            },
+            {
+              "mot": "boire",
+              "syllabes": "boi/re",
+              "pieges": [
+                4
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 4,
+                  "lettres": "e",
+                  "texte": "Le e final ne se prononce pas.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "Il faut boire de l'eau chaque jour."
+            },
+            {
+              "mot": "la soupe",
+              "syllabes": "la sou/pe",
+              "pieges": [
+                7
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 7,
+                  "lettres": "e",
+                  "texte": "Le e final ne se prononce pas.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "La soupe chaude réchauffe les enfants en hiver."
+            }
+          ],
+          "phrases": [],
+          "etapes": {}
         }
       ]
     },
@@ -2720,5 +2993,5 @@
       "listes": []
     }
   ],
-  "publieLe": "2026-11-30T18:05:33.646Z"
+  "publieLe": "2026-11-30T18:09:30.284Z"
 }
