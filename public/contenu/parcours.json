@@ -2951,6 +2951,459 @@
             "Après le déjeuner, nous devons trouver le secret afin que tout soit clair."
           ],
           "etapes": {}
+        },
+        {
+          "id": "l-mx6ezd3wr2o",
+          "titre": "Toutankhamon - 3",
+          "valide": true,
+          "mots": [
+            {
+              "mot": "un détail",
+              "syllabes": "un dé/tail",
+              "pieges": [
+                4,
+                6,
+                7,
+                8
+              ],
+              "groupesLoupe": [
+                [
+                  4
+                ],
+                [
+                  6,
+                  7,
+                  8
+                ]
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 4,
+                  "lettres": "é",
+                  "texte": "Attention à l'accent sur le é.",
+                  "aValider": false
+                },
+                {
+                  "debut": 6,
+                  "lettres": "ail",
+                  "texte": "Le groupe « ail »",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention à l'accent sur le é. Le groupe « ail »",
+              "famille": "détaillé",
+              "phrase": "Un détail rend la description plus précise."
+            },
+            {
+              "mot": "l'or",
+              "syllabes": "l'/or",
+              "pieges": [],
+              "astucesLoupe": [],
+              "astuce": "",
+              "famille": "",
+              "phrase": "L'or brille dans le soleil."
+            },
+            {
+              "mot": "une feuille",
+              "syllabes": "u/ne feuil/le",
+              "pieges": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "groupesLoupe": [
+                [
+                  5,
+                  6,
+                  7
+                ],
+                [
+                  8,
+                  9
+                ],
+                [
+                  10
+                ]
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 5,
+                  "lettres": "eui",
+                  "texte": "Le groupe « eui » se prononce /œy/",
+                  "aValider": false
+                },
+                {
+                  "debut": 8,
+                  "lettres": "ll",
+                  "texte": "Attention à la double consonne.",
+                  "aValider": false
+                },
+                {
+                  "debut": 10,
+                  "lettres": "e",
+                  "texte": "Le e final ne se prononce pas.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Le groupe « eui » se prononce /œy/ Attention à la double consonne. Le e final ne se prononce pas.",
+              "famille": "feuillage",
+              "phrase": "Une feuille tombe doucement de l'arbre."
+            },
+            {
+              "mot": "la momie",
+              "syllabes": "la mo/mie",
+              "pieges": [
+                7
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 7,
+                  "lettres": "e",
+                  "texte": "Le e final ne se prononce pas.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "La momie repose dans le sarcophage."
+            },
+            {
+              "mot": "un masque",
+              "syllabes": "un mas/que",
+              "pieges": [
+                7,
+                8
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 7,
+                  "lettres": "u",
+                  "texte": "Après la lettre q, il y a un \"u\" muet.",
+                  "aValider": false
+                },
+                {
+                  "debut": 8,
+                  "lettres": "e",
+                  "texte": "Le e final ne se prononce pas.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Après la lettre q, il y a un \"u\" muet. Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "Un masque protège le visage du soleil."
+            },
+            {
+              "mot": "la pierre",
+              "syllabes": "la pier/re",
+              "pieges": [
+                6,
+                7,
+                8
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 6,
+                  "lettres": "rr",
+                  "texte": "Attention à la double consonne.",
+                  "aValider": false
+                },
+                {
+                  "debut": 8,
+                  "lettres": "e",
+                  "texte": "Le e final ne se prononce pas.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention à la double consonne. Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "La pierre est lourde et solide."
+            },
+            {
+              "mot": "une merveille",
+              "syllabes": "u/ne mer/veil/le",
+              "pieges": [
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 8,
+                  "lettres": "ei",
+                  "texte": "Le groupe « ei »",
+                  "aValider": false
+                },
+                {
+                  "debut": 10,
+                  "lettres": "ll",
+                  "texte": "Attention à la double consonne.",
+                  "aValider": false
+                },
+                {
+                  "debut": 12,
+                  "lettres": "e",
+                  "texte": "Le e final ne se prononce pas.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Le groupe « ei » Attention à la double consonne. Le e final ne se prononce pas.",
+              "famille": "merveilleux",
+              "phrase": "Une merveille éclaire le musée."
+            },
+            {
+              "mot": "protéger",
+              "syllabes": "pro/té/ger",
+              "pieges": [
+                4,
+                5
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 4,
+                  "lettres": "é",
+                  "texte": "Attention à l'accent sur le é.",
+                  "aValider": false
+                },
+                {
+                  "debut": 5,
+                  "lettres": "g",
+                  "texte": "Le g fait le son [j] car il est devant e, i ou y.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention à l'accent sur le é. Le g fait le son [j] car il est devant e, i ou y.",
+              "famille": "",
+              "phrase": "Il faut protéger les animaux menacés."
+            },
+            {
+              "mot": "funéraire",
+              "syllabes": "fu/né/ra/i/re",
+              "pieges": [
+                3,
+                5,
+                6,
+                8
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 3,
+                  "lettres": "é",
+                  "texte": "Attention à l'accent sur le é.",
+                  "aValider": false
+                },
+                {
+                  "debut": 5,
+                  "lettres": "ai",
+                  "texte": "Le groupe « ai » se prononce /è/",
+                  "aValider": false
+                },
+                {
+                  "debut": 8,
+                  "lettres": "e",
+                  "texte": "Le e final ne se prononce pas.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention à l'accent sur le é. Le groupe « ai » se prononce /è/ Le e final ne se prononce pas.",
+              "famille": "funèbre",
+              "phrase": "Le rite funéraire honore les défunts."
+            },
+            {
+              "mot": "recouvert",
+              "syllabes": "re/cou/vert",
+              "pieges": [
+                8
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 8,
+                  "lettres": "t",
+                  "texte": "Attention au t muet à la fin.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention au t muet à la fin.",
+              "famille": "",
+              "phrase": "Le sol est recouvert de neige."
+            },
+            {
+              "mot": "recouverte",
+              "syllabes": "re/cou/ver/te",
+              "pieges": [
+                9
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 9,
+                  "lettres": "e",
+                  "texte": "Le e final ne se prononce pas.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "La table est recouverte d'une nappe blanche."
+            },
+            {
+              "mot": "précieux",
+              "syllabes": "pré/ci/eux",
+              "pieges": [
+                2,
+                3,
+                5,
+                6,
+                7
+              ],
+              "groupesLoupe": [
+                [
+                  2
+                ],
+                [
+                  3
+                ],
+                [
+                  5,
+                  6
+                ],
+                [
+                  7
+                ]
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 2,
+                  "lettres": "é",
+                  "texte": "Attention à l'accent sur le é.",
+                  "aValider": false
+                },
+                {
+                  "debut": 3,
+                  "lettres": "c",
+                  "texte": "Le c fait le son [s] car il est devant e, i ou y.",
+                  "aValider": false
+                },
+                {
+                  "debut": 5,
+                  "lettres": "eu",
+                  "texte": "Le groupe « eu » se prononce /e/",
+                  "aValider": false
+                },
+                {
+                  "debut": 7,
+                  "lettres": "x",
+                  "texte": "Attention au x muet à la fin.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention à l'accent sur le é. Le c fait le son [s] car il est devant e, i ou y. Le groupe « eu » se prononce /e/ Attention au x muet à la fin.",
+              "famille": "peu",
+              "phrase": "Ce bijou est très précieux pour elle."
+            },
+            {
+              "mot": "précieuse",
+              "syllabes": "pré/ci/eu/se",
+              "pieges": [
+                2,
+                3,
+                5,
+                6,
+                7,
+                8
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 2,
+                  "lettres": "é",
+                  "texte": "Attention à l'accent sur le é.",
+                  "aValider": false
+                },
+                {
+                  "debut": 3,
+                  "lettres": "c",
+                  "texte": "Le c fait le son [s] car il est devant e, i ou y.",
+                  "aValider": false
+                },
+                {
+                  "debut": 5,
+                  "lettres": "e",
+                  "texte": "attention au [eu] qui se prononce /e/",
+                  "aValider": false
+                },
+                {
+                  "debut": 6,
+                  "lettres": "u",
+                  "texte": "Le u est muet",
+                  "aValider": false
+                },
+                {
+                  "debut": 7,
+                  "lettres": "s",
+                  "texte": "Le s fait le son [z] car il est entre deux voyelles.",
+                  "aValider": false
+                },
+                {
+                  "debut": 8,
+                  "lettres": "e",
+                  "texte": "Le e final ne se prononce pas.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention à l'accent sur le é. Le c fait le son [s] car il est devant e, i ou y. attention au [eu] qui se prononce /e/ Le u est muet Le s fait le son [z] car il est entre deux voyelles. Le e final ne se prononce pas.",
+              "famille": "précieux",
+              "phrase": "Cette pierre est précieuse et rare."
+            },
+            {
+              "mot": "trois",
+              "syllabes": "trois",
+              "pieges": [
+                4
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 4,
+                  "lettres": "s",
+                  "texte": "Attention au s muet à la fin.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention au s muet à la fin.",
+              "famille": "",
+              "phrase": "Il y a trois pommes dans le panier."
+            },
+            {
+              "mot": "mille",
+              "syllabes": "mi/lle",
+              "pieges": [
+                2,
+                3,
+                4
+              ],
+              "astucesLoupe": [
+                {
+                  "debut": 2,
+                  "lettres": "ll",
+                  "texte": "Attention à la double consonne.",
+                  "aValider": false
+                },
+                {
+                  "debut": 4,
+                  "lettres": "e",
+                  "texte": "Le e final ne se prononce pas.",
+                  "aValider": false
+                }
+              ],
+              "astuce": "Attention à la double consonne. Le e final ne se prononce pas.",
+              "famille": "",
+              "phrase": "Mille étoiles brillent dans le ciel nocturne."
+            }
+          ],
+          "phrases": [],
+          "etapes": {}
         }
       ]
     },
@@ -2979,5 +3432,5 @@
       "listes": []
     }
   ],
-  "publieLe": "2026-11-30T19:01:51.603Z"
+  "publieLe": "2026-12-02T17:51:18.863Z"
 }
